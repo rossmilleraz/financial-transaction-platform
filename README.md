@@ -2,68 +2,60 @@
 
 ## Overview
 
-This is a personal data engineering project focused on building an end-to-end financial data platform. The goal is to simulate how a large financial institution processes, stores and manages credit card transaction data across multiple systems.
+This is a personal data engineering project where I will build a data platform using simulated credit card transactions.
 
-I started this project to gain more practical experience with data engineering, particularly database architecture, distributed processing, cloud platforms and building reliable data pipelines.
+I wanted to work on a project that gives me a better understanding of how financial companies manage large amounts of data. My main focus is learning how to build data pipelines, work with different databases and make sure data is accurate and accessible.
 
-The project will use over one million synthetic financial transactions, along with customer, account, merchant and risk event data.
+## Business Objectives
 
-## Business Questions
+- Combine financial data from multiple sources into one central location.
+- Ensure financial data is accurate and consistent.
+- Efficiently process large amounts of transaction data.
+- Make data available for reporting and analysis without slowing down operational databases.
 
-- Which merchant categories generate the most transaction volume?
-- What factors are associated with declined transactions?
-- How do customer spending patterns change over time?
-- Which transactions show potentially suspicious activity?
-- Which customers are approaching their credit limits?
-- How does transaction activity vary across geographic regions?
+## Project Goals
 
-## Engineering Goals
+- Generate and process over one million financial transactions.
+- Build relational and NoSQL databases.
+- Create automated ETL pipelines using Python and SQL.
+- Work with distributed data processing and cloud storage.
+- Improve database and query performance.
+- Test data quality and handle pipeline errors.
+- Learn how financial data can be stored and accessed securely.
 
-- Integrate data from relational databases, NoSQL databases and APIs.
-- Build automated, incremental ETL pipelines.
-- Separate transactional and analytical workloads (OLTP and OLAP).
-- Implement Bronze, Silver and Gold data layers.
-- Improve query performance through indexing and partitioning.
-- Handle duplicate, missing and invalid records.
-- Implement automated testing, logging and pipeline monitoring.
-- Explore database replication, recovery and high availability.
-- Apply data security, privacy and governance practices.
+## Planned Technologies
 
-## Planned Tools and Technologies
-
-| Technology | Purpose |
-|---|---|
-| Python | Data processing and automation |
-| SQL | Database development and querying |
-| PostgreSQL | Transactional database |
-| MongoDB | Risk event storage |
-| FastAPI | API integration |
-| Databricks / PySpark | Distributed data processing |
-| Delta Lake / Parquet | Data storage |
-| Google BigQuery | Cloud data warehouse |
-| Pytest | Automated testing |
-| Docker | Containerization |
-| Power BI | Financial reporting |
+- Python
+- SQL
+- PostgreSQL
+- MongoDB
+- REST APIs
+- Databricks and PySpark
+- Delta Lake
+- Google BigQuery
+- Docker
+- Pytest
+- Power BI
 
 ## Project Progress
 
-- [x] Repository setup
-- [ ] Business requirements and architecture
-- [ ] Relational database development
-- [ ] Synthetic data generation
-- [ ] API and NoSQL integration
-- [ ] ETL pipeline development
+- [x] Initial project setup
+- [ ] Business requirements
+- [ ] Database design
+- [ ] Data generation
+- [ ] Data ingestion
+- [ ] ETL pipelines
 - [ ] Distributed data processing
 - [ ] Cloud data warehouse
 - [ ] Performance optimization
 - [ ] Testing and monitoring
-- [ ] Security and data governance
-- [ ] Financial reporting
+- [ ] Data security
+- [ ] Documentation
 
-## Data
+## Dataset
 
-All data used in this project will be synthetically generated. No real customer information or financial records will be used.
+All data will be generated using Python and will include customer accounts, credit card transactions, merchants and risk events. No real financial or customer information will be used.
 
 ## Status
 
-Currently in development. Documentation, implementation details and performance benchmarks will be added as the project progresses.
+Currently in development. I will update this repository as I complete each stage of the project and document what I learn along the way.
